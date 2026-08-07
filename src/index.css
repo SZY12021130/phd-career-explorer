@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 低饱和暖色主题：米白底 / 暖灰文字 / 琥珀点缀 */
+    --background: 36 33% 97%;
+    --foreground: 24 10% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 18%;
+    --primary: 32 95% 36%;
+    --primary-foreground: 36 40% 97%;
+    --secondary: 34 24% 93%;
+    --secondary-foreground: 24 10% 24%;
+    --muted: 34 20% 94%;
+    --muted-foreground: 28 8% 44%;
+    --accent: 34 32% 90%;
+    --accent-foreground: 28 30% 26%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 32 16% 87%;
+    --input: 32 16% 87%;
+    --ring: 32 95% 36%;
+    --radius: 0.75rem;
+    --sidebar-background: 36 33% 96%;
+    --sidebar-foreground: 24 10% 26%;
+    --sidebar-primary: 32 95% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 34 24% 92%;
+    --sidebar-accent-foreground: 24 10% 24%;
+    --sidebar-border: 32 16% 88%;
+    --sidebar-ring: 32 95% 36%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Noto Serif SC', 'Songti SC', serif;
+  }
+}
+
+@layer utilities {
+  .card-shadow {
+    box-shadow: 0 1px 2px rgb(60 45 20 / 0.04), 0 8px 24px -12px rgb(60 45 20 / 0.12);
+  }
+  .card-shadow-lg {
+    box-shadow: 0 2px 4px rgb(60 45 20 / 0.05), 0 20px 44px -16px rgb(60 45 20 / 0.18);
+  }
+}
